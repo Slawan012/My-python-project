@@ -1,0 +1,7 @@
+a = float(input("Enter first term (a): "))
+r = float(input("Enter common ratio (r): "))
+n = int(input("Enter term number (n): "))
+
+nth_term = a * (r ** (n - 1))
+
+print(f"The {n}-th term of the GP is: {nth_term}")
